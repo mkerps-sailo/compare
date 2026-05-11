@@ -1,0 +1,4 @@
+export enum EApi {
+  PANEL = 'LEGACY_PANEL',
+  DESCARGAS = 'LEGACY_DESCARGAS',
+}
