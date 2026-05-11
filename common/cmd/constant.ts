@@ -5,7 +5,7 @@ export const CMDS: ICMDS = {
     companies: {
       search: {
         one: 'auth.companies.search.one',
-        all: 'auth.companies.search.list',
+        all: 'auth.companies.search.all',
       },
     },
     validate: {
@@ -53,11 +53,6 @@ export const CMDS: ICMDS = {
         list: 'commercial.contracts.search.list',
         reference: 'commercial.contracts.search.reference',
         all: 'commercial.contracts.search.all',
-      },
-    },
-    products: {
-      search: {
-        one: 'commercial.products.search.one',
       },
     },
   },
