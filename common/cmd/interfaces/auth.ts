@@ -13,15 +13,7 @@ interface IValidate {
   readonly legacy: string;
 }
 
-interface IIdentity {
-  readonly search: {
-    readonly one: string;
-    readonly list: string;
-  };
-}
-
 export interface ICMDAuth {
   readonly companies: ICompanies;
   readonly validate: IValidate;
-  readonly identity: IIdentity;
 }
