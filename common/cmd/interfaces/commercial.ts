@@ -13,7 +13,7 @@ interface IContracts extends ICMDCreate {
   };
 }
 
-interface IProducts {
+interface IPanelProducts {
   readonly search: {
     readonly one: string;
   };
@@ -21,5 +21,5 @@ interface IProducts {
 
 export interface ICMDCommercial {
   readonly contracts: IContracts;
-  readonly products: IProducts;
+  readonly 'panel-products': IPanelProducts;
 }
