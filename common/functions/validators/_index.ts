@@ -1,1 +1,0 @@
-export { isStringFn } from './string';

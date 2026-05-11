@@ -9,7 +9,6 @@ export type {
   TContractAuth,
   TContractAuthCompanies,
   TContractAuthValidation,
-  TContractAuthIdentity,
   // muvin-ms-commercial.
   TContractCommercial,
   TContractCommercialContracts,

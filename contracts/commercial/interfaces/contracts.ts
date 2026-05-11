@@ -95,7 +95,6 @@ type TContractSearchAll = TContractSend<
 interface IContractSearchListContent extends IPagination {
   readonly company: string;
   readonly client: string;
-  readonly broker: string;
   readonly code: number;
 }
 

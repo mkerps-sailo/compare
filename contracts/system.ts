@@ -28,7 +28,6 @@ export type TMicroserviceActions = Record<string, TEntityActions>;
 export type TContractAuth = MsAuth;
 export type TContractAuthCompanies = MsAuth['companies'];
 export type TContractAuthValidation = MsAuth['validation'];
-export type TContractAuthIdentity = MsAuth['identity'];
 
 // * CPE.
 
